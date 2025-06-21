@@ -72,7 +72,7 @@
 <h4>Sprint Goals</h4>
 <ul>
 <li>Complete slash commands implementation</li>
-<li>Integrate database support (SQLite/PostgreSQL)</li>
+<li>Integrate database support (SQLite/PostgreSQL/Monogodb)</li>
 <li>Implement user permission system</li>
 <li>Add command cooldowns and rate limiting</li>
 </ul>
